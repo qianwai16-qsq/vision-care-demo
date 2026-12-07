@@ -1,0 +1,14 @@
+/* Matches doctor-theme.css and the doctor workspace palette. */
+body.doctor-login{background:radial-gradient(ellipse at 90% 100%,#153f9b55,transparent 70%),#030712;color:#eaf0ff;font-family:"Microsoft YaHei",system-ui,sans-serif}
+.doctor-login .login-card{background:rgba(9,17,34,.72);border:2px solid rgba(255,255,255,.12);border-radius:8px;backdrop-filter:blur(18px);box-shadow:0 24px 85px #0005}
+.doctor-login h1{color:#eaf0ff;font-weight:500}
+.doctor-login p{color:#9fb0d0}
+.doctor-login .kicker{color:#9dbbff;font-size:11px;letter-spacing:2px}
+.doctor-login .notice{background:#5b8cff15;border-left:3px solid #5b8cff;color:#9fb0d0}
+.doctor-login label{color:#eaf0ff;font-size:14px}
+.doctor-login select,.doctor-login input{background:#06122e;border:1px solid rgba(255,255,255,.2);border-radius:4px;color:#eaf0ff}
+.doctor-login button{background:#f2f6ff;color:#05070b;border:2px solid transparent;border-radius:3px;font-size:14px;min-height:44px}
+.doctor-login button:hover{background:#fff;border-color:#5b8cff;box-shadow:0 0 0 5px #5b8cff22}
+.doctor-login button:focus-visible,.doctor-login select:focus-visible{outline:2px solid #9dbbff;outline-offset:3px}
+.doctor-login [hidden]{display:none!important}
+.doctor-login #error{color:#f3d9a8}

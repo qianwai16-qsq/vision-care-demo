@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>视界 · 沉浸式视觉空间</title><link rel="stylesheet" href="space.css"></head><body>
+<canvas id="world" aria-label="可旋转缩放的三维眼球模型"></canvas><div class="vignette"></div>
+<header><div class="brand">◉ <b>视界</b><small>VISION / IMMERSIVE CARE</small></div><div class="header-actions"><span class="pill">交互原型 · 非医疗设备</span><button id="visitLink">我的检查记录</button><button id="full">⛶ 全屏</button><button id="help">暂停 / 不适求助</button></div></header>
+<div class="coordinates">PERSONAL VISION SPACE<br><span id="chapter">00 / 进入空间</span></div>
+<section class="patient-identity" aria-label="患者信息"><div class="identity-heading">患者信息 <span>演示资料</span></div><div class="identity-main"><strong>林晓</strong><span>年龄 <b>46 岁</b></span></div><div class="identity-id">身份证号 <span>110***********002X</span></div></section>
+<section class="doctor-identity" aria-label="医生信息"><div class="doctor-icon">＋</div><div><div class="identity-heading">负责医生 <span>演示资料</span></div><strong>陈医生</strong><span class="doctor-dept">眼科 · 视光门诊</span><div class="identity-id">工号 <span>DEMO-0086</span></div></div></section>
+<section id="welcome" class="welcome"><div class="eyebrow">一个可以用双手探索的视觉空间</div><h1>看见，更清楚的自己。</h1><p>走近眼睛的结构，理解每一次检查。<br>抬起手，让探索从指尖开始。</p><div class="actions"><button class="primary" id="enter">进入空间 · 开启摄像头　↗</button></div><div class="caption">摄像头仅在允许后开启 · 画面在本机处理，不录制、不上传</div></section>
+<aside id="left" class="panel hidden"></aside><aside id="right" class="panel hidden"></aside>
+<div id="modelLabel" class="model-label hidden"><span>眼睛结构 · 全息示意</span><small>无个人影像接入，不代表你的诊断</small></div>
+<div id="gestureTip" class="gesture-tip"><span class="dot"></span><span id="status">可用鼠标拖动模型 · 滚轮缩放</span></div>
+<div id="camBox" class="cam hidden"><video id="video" autoplay playsinline muted></video><canvas id="hands" width="320" height="240"></canvas><div>本机识别 · <span id="handState">等待手部</span><button id="camClose" aria-label="关闭摄像头">×</button></div></div>
+<div id="cursor" class="hand-cursor hidden"></div>
+<nav id="nav" class="hidden"><button data-view="model" class="active">01　探索模型</button><button data-view="scan">02　看懂检查</button><button data-view="train">03　康复旅程</button><button data-view="records">04　体验记录</button></nav>
+<footer><span>示意模型与训练流程，不构成诊断或治疗</span><span id="zoomRead">模型比例 100%</span></footer><div id="modalRoot"></div><div id="toast" role="status"></div>
+<script>if(location.protocol==='file:'){document.querySelector('#modalRoot').innerHTML='<div class="shade"><div class="dialog"><h2>请启动三维体验</h2><p>新版需要本地服务来加载三维模型和摄像头识别。请打开同文件夹中的「启动体验.cmd」，然后在浏览器进入 <b>http://localhost:8765</b>。</p><p>这是本机运行，不会把画面上传。</p></div></div>'}</script><script type="module" src="space.js"></script></body></html>
